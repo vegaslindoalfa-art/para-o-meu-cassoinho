@@ -1,10 +1,10 @@
 
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Para o meu cassoinho ♡</title>
+<title>para o meu cassoinho ♡</title>
 
 <style>
 * {
@@ -13,11 +13,167 @@
 
 body {
     margin: 0;
-    background: #eee5d8;
+    background: #f3ede4;
     color: #59443b;
     font-family: Georgia, serif;
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+header {
+    text-align: center;
+    padding: 85px 22px 55px;
+}
+
+.sobretitulo {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #a18a78;
+}
+
+header h1 {
+    font-size: 34px;
+    font-weight: normal;
+    margin: 15px 0;
+}
+
+header p {
+    font-size: 14px;
+    color: #927b6c;
+}
+
+main {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    padding: 0 24px 70px;
+}
+
+.secao {
+    margin: 35px 0 65px;
+}
+
+.moldura {
+    background: #faf6ef;
+    border: 1px solid #d8c8b7;
+    outline: 1px solid #e5d9cc;
+    outline-offset: 5px;
+    padding: 30px 25px;
+    margin: 12px 0;
+    text-align: center;
+    box-shadow: 0 5px 18px #6b51401a;
+}
+
+.moldura h2 {
+    font-size: 25px;
+    font-weight: normal;
+    margin: 0 0 14px;
+    color: #735747;
+}
+
+.moldura p {
+    font-size: 14px;
+    margin: 12px 0;
+}
+
+.detalhe {
+    color: #b69b82;
+    letter-spacing: 5px;
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+.titulo-fotos {
+    text-align: center;
+    margin: 65px 0 30px;
+}
+
+.titulo-fotos h2 {
+    font-size: 30px;
+    margin: 0;
+    color: #715344;
+}
+
+.titulo-fotos p {
+    font-size: 14px;
+    font-style: italic;
+    color: #9b8270;
+    margin-top: 3px;
+}
+
+.foto {
+    margin: 25px 0;
     text-align: center;
 }
+
+.foto img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 7px solid #faf6ef;
+    outline: 1px solid #d8c8b7;
+    box-shadow: 0 5px 15px #59443b20;
+}
+
+.foto-placeholder {
+    min-height: 230px;
+    background: #eee4d8;
+    border: 1px dashed #bba28e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #967d6b;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.presente {
+    margin: 30px 0 45px;
+}
+
+.presente p {
+    text-align: center;
+    font-size: 14px;
+    padding: 5px 12px;
+}
+
+.presente-nome {
+    text-align: center;
+    font-size: 18px;
+    color: #795b49;
+    margin: 15px 0 5px;
+}
+
+.cartao-citacao {
+    margin-top: 30px;
+    padding: 24px 19px;
+    background: #f1d8df;
+    border: 1px solid #d7aab8;
+    color: #89566a;
+    border-radius: 3px;
+    box-shadow: 0 4px 12px #89566a18;
+}
+
+.cartao-citacao p {
+    font-style: italic;
+    font-size: 15px;
+}
+
+.cartao-citacao .autor {
+    font-style: normal;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.rodape {
+    text-align: center;
+    padding: 30px 15px 55px;
+    color: #9c8574;
+    font-size: 12px;
+}
+
+/* BOTÃO DA MÚSICA */
 
 .botao-musica {
     position: fixed;
@@ -49,86 +205,114 @@ body {
     pointer-events: none;
 }
 
-header {
-    padding: 65px 20px 45px;
+/* MARIPOSAS VOANDO */
+
+.mariposa {
+    position: fixed;
+    z-index: 5;
+    pointer-events: none;
+    width: 43px;
+    height: 43px;
+    animation: voar 12s ease-in-out infinite;
+    opacity: 0.75;
 }
 
-header p {
-    font-size: 12px;
-    letter-spacing: 3px;
-}
-
-h1 {
-    font-size: 38px;
-    font-weight: normal;
-    font-style: italic;
-}
-
-.subtitulo {
-    font-size: 15px;
-    line-height: 1.8;
-}
-
-section {
-    padding: 35px 20px;
-    max-width: 650px;
-    margin: auto;
-}
-
-h2 {
-    font-size: 25px;
-    font-weight: normal;
-    font-style: italic;
-}
-
-.linha {
-    width: 45px;
-    border-top: 1px solid #a88b78;
-    margin: 20px auto;
-}
-
-.galeria {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-}
-
-.foto {
+.mariposa svg {
     width: 100%;
-    background: #f8f2e9;
-    padding: 9px 9px 25px;
-    box-shadow: 0 3px 10px #59443b22;
+    height: 100%;
+    overflow: visible;
 }
 
-.foto img {
-    width: 100%;
-    height: auto;
-    display: block;
+.asa-esquerda {
+    transform-origin: 25px 30px;
+    animation: asas 1.2s ease-in-out infinite alternate;
 }
 
-.texto-foto {
-    padding: 15px 10px 28px;
-    font-size: 16px;
-    line-height: 1.9;
-    font-style: italic;
+.asa-direita {
+    transform-origin: 25px 30px;
+    animation: asas 1.2s ease-in-out infinite alternate-reverse;
 }
 
-.cartinha {
-    background: #f8f2e9;
-    padding: 30px 22px;
-    line-height: 1.9;
-    font-size: 15px;
-    text-align: left;
+.mariposa.um {
+    left: 2%;
+    top: 20%;
 }
 
-footer {
-    padding: 40px 15px;
-    font-size: 13px;
+.mariposa.dois {
+    right: 3%;
+    top: 48%;
+    width: 34px;
+    animation-delay: -4s;
 }
 
-@media (max-width: 400px) {
-    h1 {
-        font-size: 31px;
+.mariposa.tres {
+    left: 3%;
+    top: 73%;
+    width: 30px;
+    animation-delay: -7s;
+}
+
+.mariposa.quatro {
+    right: 2%;
+    top: 85%;
+    width: 40px;
+    animation-delay: -2s;
+}
+
+@keyframes voar {
+    0%, 100% {
+        transform: translate(0, 0) rotate(-8deg);
+    }
+    25% {
+        transform: translate(12px, -18px) rotate(8deg);
+    }
+    50% {
+        transform: translate(-5px, -32px) rotate(-5deg);
+    }
+    75% {
+        transform: translate(10px, -12px) rotate(10deg);
+    }
+}
+
+@keyframes asas {
+    from {
+        transform: rotateY(0deg) rotate(-12deg);
+    }
+    to {
+        transform: rotateY(55deg) rotate(12deg);
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+
+    .moldura {
+        padding: 25px 18px;
+    }
+
+    .mariposa {
+        opacity: 0.6;
+        width: 28px;
+    }
+
+    .mariposa.dois,
+    .mariposa.quatro {
+        right: 1%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mariposa,
+    .asa-esquerda,
+    .asa-direita {
+        animation: none;
     }
 }
 </style>
@@ -136,89 +320,309 @@ footer {
 
 <body>
 
-<button class="botao-musica" id="botaoMusica" onclick="alternarMusica()">
-    🔊 Música
-</button>
+<button class="botao-musica" id="botaoMusica"
+onclick="alternarMusica()">🔊 Música</button>
 
 <div id="player-musica"></div>
 
+<!-- MARIPOSAS DECORATIVAS -->
+
+<div class="mariposa um">
+<svg viewBox="0 0 50 50">
+<g fill="#ad8b70" stroke="#8c6c56" stroke-width="0.8">
+<g class="asa-esquerda">
+<path d="M25 29 C13 2 0 9 8 25 C12 34 19 35 25 32Z"/>
+<path d="M25 30 C10 27 12 44 24 36Z"/>
+</g>
+<g class="asa-direita">
+<path d="M25 29 C37 2 50 9 42 25 C38 34 31 35 25 32Z"/>
+<path d="M25 30 C40 27 38 44 26 36Z"/>
+</g>
+</g>
+<path d="M25 26 L25 40" stroke="#715344" stroke-width="2" stroke-linecap="round"/>
+<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17"
+stroke="#715344" fill="none" stroke-width="1"/>
+</svg>
+</div>
+
+<div class="mariposa dois">
+<svg viewBox="0 0 50 50">
+<g fill="#c4a58b" stroke="#96775f" stroke-width="0.8">
+<g class="asa-esquerda">
+<path d="M25 29 C13 2 0 9 8 25 C12 34 19 35 25 32Z"/>
+<path d="M25 30 C10 27 12 44 24 36Z"/>
+</g>
+<g class="asa-direita">
+<path d="M25 29 C37 2 50 9 42 25 C38 34 31 35 25 32Z"/>
+<path d="M25 30 C40 27 38 44 26 36Z"/>
+</g>
+</g>
+<path d="M25 26 L25 40" stroke="#715344" stroke-width="2" stroke-linecap="round"/>
+<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17"
+stroke="#715344" fill="none" stroke-width="1"/>
+</svg>
+</div>
+
+<div class="mariposa tres">
+<svg viewBox="0 0 50 50">
+<g fill="#d0b69d" stroke="#96775f" stroke-width="0.8">
+<g class="asa-esquerda">
+<path d="M25 29 C13 2 0 9 8 25 C12 34 19 35 25 32Z"/>
+<path d="M25 30 C10 27 12 44 24 36Z"/>
+</g>
+<g class="asa-direita">
+<path d="M25 29 C37 2 50 9 42 25 C38 34 31 35 25 32Z"/>
+<path d="M25 30 C40 27 38 44 26 36Z"/>
+</g>
+</g>
+<path d="M25 26 L25 40" stroke="#715344" stroke-width="2" stroke-linecap="round"/>
+<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17"
+stroke="#715344" fill="none" stroke-width="1"/>
+</svg>
+</div>
+
+<div class="mariposa quatro">
+<svg viewBox="0 0 50 50">
+<g fill="#ad8b70" stroke="#8c6c56" stroke-width="0.8">
+<g class="asa-esquerda">
+<path d="M25 29 C13 2 0 9 8 25 C12 34 19 35 25 32Z"/>
+<path d="M25 30 C10 27 12 44 24 36Z"/>
+</g>
+<g class="asa-direita">
+<path d="M25 29 C37 2 50 9 42 25 C38 34 31 35 25 32Z"/>
+<path d="M25 30 C40 27 38 44 26 36Z"/>
+</g>
+</g>
+<path d="M25 26 L25 40" stroke="#715344" stroke-width="2" stroke-linecap="round"/>
+<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17"
+stroke="#715344" fill="none" stroke-width="1"/>
+</svg>
+</div>
+
 <header>
-    <p>UM PRESENTINHO PARA VOCÊ</p>
+    <div class="sobretitulo">UM PRESENTINHO PARA VOCÊ</div>
     <h1>para o meu cassoinho ♡</h1>
-    <div class="linha"></div>
-    <p class="subtitulo">
-        fiz esse cantinho para guardar<br>
-        um pouquinho do que sinto por você.
-    </p>
+    <p>feito especialmente para você, com todo o meu carinho.</p>
+    <div class="detalhe">✧ ♡ ✧</div>
 </header>
 
-<section>
-    <h2>um pedacinho de nós</h2>
-    <div class="linha"></div>
+<main>
 
-    <div class="galeria">
+<!-- 01: SOBRE VOCÊ -->
 
-        <div class="foto">
-            <img src="1b985a86cabd6dac3f7de13f8ce9ba50.jpg">
-        </div>
-        <div class="texto-foto">
-            alguns momentos merecem ser guardados com carinho.
-        </div>
-
-        <div class="foto">
-            <img src="24e3051c94acf40782ceab5f641e8568%20(1).jpg">
-        </div>
-        <div class="texto-foto">
-            gosto de pensar em todas as lembranças que ainda vamos construir.
-        </div>
-
-        <div class="foto">
-            <img src="31f5b99bd154872cf346e43ac1705394%20(1).jpg">
-        </div>
-        <div class="texto-foto">
-            você faz parte de tantos pedacinhos bonitos dos meus dias.
-        </div>
-
-        <div class="foto">
-            <img src="71a7d70e031e3343e2096d2b69d2ccd8.jpg">
-        </div>
-        <div class="texto-foto">
-            se eu pudesse, guardaria cada instante especial em um potinho.
-        </div>
-
-        <div class="foto">
-            <img src="d4f6460e2944d22074315752e0a1bb55.jpg">
-        </div>
-
-    </div>
-</section>
-
-<section>
-    <h2>uma cartinha para você</h2>
-    <div class="linha"></div>
-
-    <div class="cartinha">
-        Meu amor,
+<section class="secao">
+    <div class="moldura">
+        <div class="detalhe">♡ ✧ ♡</div>
+        <h2>sobre você</h2>
 
         <p>
-        Esse cantinho foi feito especialmente para você.
-        Queria guardar aqui algumas das nossas lembranças,
-        palavras e pequenos pedacinhos da nossa história.
+        Meu amor, você é o ser humano mais doce que existe.
+        Ter você para mim ainda parece um sonho, porque você
+        é realmente incrível. É engraçado e inteligente na
+        mesma medida. Sua personalidade me encantou desde a
+        primeira vez e continua me encantando todos os dias.
         </p>
 
         <p>
-        Espero que, ao visitar esse lugar,
-        você consiga sentir um pouquinho de todo
-        o carinho que coloquei em cada detalhe.
+        Estar com você é leve, eu me sinto flutuando.
+        Nosso relacionamento é algo que eu nunca pensei
+        que conseguiria alcançar, era tudo o que eu sempre quis.
         </p>
 
-        Com amor, ♡
+        <p>
+        Eu te amo mesmo com o seu jeitinho complexado.
+        Eu te amo mesmo quando você me fala sobre todas as
+        espécies de mariposas e besouros que existem, e eu
+        ainda finjo que estou entendendo tudinho.
+        </p>
+
+        <p>
+        Você é o meu sonho realizado e quero continuar
+        com você para todo o sempre. ♡
+        </p>
+        <div class="detalhe">✧ ♡ ✧</div>
     </div>
 </section>
 
-<footer>
+<!-- 02: NÓS -->
+
+<section class="secao">
+    <div class="titulo-fotos">
+        <h2><strong>Nós</strong></h2>
+        <p>os momentos com você são os mais bonitos</p>
+        <div class="detalhe">♡</div>
+    </div>
+
+    <div class="foto">
+        <img src="1b985a86cabd6dac3f7de13f8ce9ba50.jpg">
+    </div>
+
+    <div class="foto">
+        <img src="24e3051c94acf40782ceab5f641e8568%20(1).jpg">
+    </div>
+
+    <div class="foto">
+        <img src="31f5b99bd154872cf346e43ac1705394%20(1).jpg">
+    </div>
+
+    <div class="foto">
+        <img src="71a7d70e031e3343e2096d2b69d2ccd8.jpg">
+    </div>
+
+    <div class="foto">
+        <img src="d4f6460e2944d22074315752e0a1bb55.jpg">
+    </div>
+</section>
+
+<!-- 03: NATAL -->
+
+<section class="secao">
+    <div class="moldura">
+        <div class="detalhe">✧ 🎄 ✧</div>
+        <h2>nosso primeiro natal ♡</h2>
+
+        <p>
+        Nosso primeiro Natal juntinhos, Momoi!!! Caraca,
+        parece que a gente já tem uma vida inteira juntos, né?
+        Mas é realmente só o nosso primeiro Natal. Eu fico
+        emocionado só de pensar.
+        </p>
+
+        <p>
+        Obrigado por passar esse momento comigo. A minha
+        data favorita do ano ganhou mais um motivo para ser
+        favorita. Eu te quero em todos os próximos natais e
+        espero que, em um futuro próximo, a gente tenha uma
+        família bem grande para comemorar juntinhos na
+        nossa casinha.
+        </p>
+
+        <p>
+        Você é o homem mais perfeito do mundo, você é a
+        pulsação do meu coração. Eu te quero para sempre.
+        </p>
+
+        <p><strong>Feliz Natal, meu amor. 💗</strong></p>
+        <div class="detalhe">♡ ✧ ♡</div>
+    </div>
+
+    <div class="foto">
+        <div class="foto-placeholder">
+            Sua foto de Natal ficará aqui ♡
+        </div>
+    </div>
+</section>
+
+<!-- 04: PRESENTES -->
+
+<section class="secao">
+
+    <div class="moldura">
+        <div class="detalhe">♡ ✧ ♡</div>
+        <h2>alguns presentinhos para você</h2>
+        <p>
+        Escolhi cada coisinha pensando em você.
+        Espero que goste de todos!
+        </p>
+        <div class="detalhe">✧</div>
+    </div>
+
+    <div class="presente">
+        <div class="foto">
+            <div class="foto-placeholder">
+                Foto da camisa de mariposa ♡
+            </div>
+        </div>
+        <div class="presente-nome">para o meu insetolover favorito</div>
+        <p>
+        É para você usar e todo mundo saber que você é
+        o maior fã de mariposas que existe. ♡
+        </p>
+    </div>
+
+    <div class="presente">
+        <div class="foto">
+            <div class="foto-placeholder">
+                Foto do brinquedo da Masha ♡
+            </div>
+        </div>
+        <div class="presente-nome">um carinho para o meu nenê</div>
+        <p>
+        Amor, eu procurei em todos os lugares um brinquedo
+        da Masha que fosse bonito, e esse foi o melhor que
+        encontrei. Espero que você goste, nenê. ♡
+        </p>
+    </div>
+
+    <div class="presente">
+        <div class="foto">
+            <div class="foto-placeholder">
+                Foto das mariposas de crochê ♡
+            </div>
+        </div>
+        <div class="presente-nome">feito à mão, com carinho</div>
+        <p>
+        Gabiru, esses bichinhos fofos fui eu que fiz de crochê!
+        Acho que não ficaram tão parecidos com os de verdade
+        (coloquei lantejoulas brilhantes para elas ficarem bem
+        cunt), mas fiz tudo com muito carinho. ♡
+        </p>
+    </div>
+
+</section>
+
+<!-- 05: NÃO ME ESQUEÇA -->
+
+<section class="secao">
+
+    <div class="moldura">
+        <div class="detalhe">✧ ♡ ✧</div>
+        <h2>não me esqueça ♡</h2>
+
+        <p>
+        Por último, eu queria te dar esse presente como
+        forma de demonstrar que te amo infinitamente e
+        te quero todos os dias. Minha alma anseia por você,
+        eu não consigo te ter longe de mim nem por um segundo.
+        </p>
+
+        <p>
+        Você me deu um pingente com essa flor e disse que
+        ela se chama não me esqueça. Nada mais justo do
+        que eu te dar um também, certo? Eu também não
+        quero que você me esqueça, jamais. Quero morar
+        no seu coração e na sua mente para sempre, então
+        espero que esse pingente te faça companhia.
+        </p>
+
+        <div class="foto">
+            <div class="foto-placeholder">
+                Foto do pingente de não me esqueça ♡
+            </div>
+        </div>
+
+        <div class="cartao-citacao">
+            <div class="detalhe">❀ ✧ ❀</div>
+            <p>
+            “Quando a gente ama alguém, de verdade,
+            esse amor não se esquece. O tempo passa,
+            tudo passa, mas no peito o amor permanece.”
+            </p>
+            <div class="autor">— Roberto Carlos</div>
+            <div class="detalhe">♡</div>
+        </div>
+
+        <div class="detalhe">✧ ♡ ✧</div>
+    </div>
+
+</section>
+
+</main>
+
+<footer class="rodape">
     feito com carinho, especialmente para você ♡
-    <p>Natal de 2026</p>
+    <br>
+    Natal de 2026
 </footer>
 
 <script>
