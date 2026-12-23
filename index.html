@@ -41,7 +41,7 @@ h1 {
 
 section {
     padding: 35px 20px;
-    max-width: 750px;
+    max-width: 650px;
     margin: auto;
 }
 
@@ -58,20 +58,27 @@ h2 {
 }
 
 .galeria {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
 }
 
 .foto {
     background: #d8c7b5;
     padding: 8px 8px 25px;
-    min-height: 145px;
+    min-height: 220px;
     display: flex;
     align-items: center;
     justify-content: center;
     color: #80695b;
     font-size: 13px;
+}
+
+.texto-foto {
+    padding: 15px 10px 25px;
+    font-size: 16px;
+    line-height: 1.9;
+    font-style: italic;
 }
 
 .cartinha {
@@ -84,15 +91,6 @@ h2 {
 footer {
     padding: 40px 15px;
     font-size: 13px;
-}
-
-button {
-    background: #79584b;
-    color: white;
-    border: none;
-    padding: 13px 25px;
-    border-radius: 25px;
-    font-family: Georgia, serif;
 }
 
 @media (max-width: 400px) {
@@ -120,16 +118,54 @@ button {
     <div class="linha"></div>
 
     <div class="galeria">
+
         <div class="foto">nossa foto 01 ♡</div>
+        <div class="texto-foto">
+            alguns momentos merecem ser guardados com carinho.
+        </div>
+
         <div class="foto">nossa foto 02 ♡</div>
+        <div class="texto-foto">
+            gosto de pensar em todas as lembranças que ainda vamos construir.
+        </div>
+
         <div class="foto">nossa foto 03 ♡</div>
+        <div class="texto-foto">
+            você faz parte de tantos pedacinhos bonitos dos meus dias.
+        </div>
+
         <div class="foto">nossa foto 04 ♡</div>
+        <div class="texto-foto">
+            se eu pudesse, guardaria cada instante especial em um potinho.
+        </div>
+
         <div class="foto">nossa foto 05 ♡</div>
+        <div class="texto-foto">
+            e ainda teria muito espaço para todas as nossas próximas histórias.
+        </div>
+
         <div class="foto">nossa foto 06 ♡</div>
+        <div class="texto-foto">
+            este é só um pedacinho de tudo o que você significa para mim.
+        </div>
+
         <div class="foto">nossa foto 07 ♡</div>
+        <div class="texto-foto">
+            que a gente continue colecionando motivos para sorrir.
+        </div>
+
         <div class="foto">nossa foto 08 ♡</div>
+        <div class="texto-foto">
+            gosto da nossa história, inclusive dos detalhes pequenininhos.
+        </div>
+
         <div class="foto">nossa foto 09 ♡</div>
+        <div class="texto-foto">
+            ainda temos tantas páginas para preencher juntos.
+        </div>
+
         <div class="foto">nossa foto 10 ♡</div>
+
     </div>
 </section>
 
