@@ -19,6 +19,36 @@ body {
     text-align: center;
 }
 
+.botao-musica {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 1000;
+    background: #f8f2e9;
+    color: #59443b;
+    border: 1px solid #cbb9a8;
+    border-radius: 25px;
+    padding: 9px 14px;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #59443b22;
+}
+
+.botao-musica:active {
+    transform: scale(0.96);
+}
+
+#player-musica {
+    position: fixed;
+    width: 200px;
+    height: 113px;
+    left: -300px;
+    bottom: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
 header {
     padding: 65px 20px 45px;
 }
@@ -55,26 +85,6 @@ h2 {
     width: 45px;
     border-top: 1px solid #a88b78;
     margin: 20px auto;
-}
-
-.musica {
-    background: #f8f2e9;
-    padding: 25px 18px;
-    margin: 10px auto 25px;
-    box-shadow: 0 3px 10px #59443b22;
-}
-
-.musica p {
-    font-size: 14px;
-    line-height: 1.8;
-    font-style: italic;
-}
-
-.player {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    border: none;
-    display: block;
 }
 
 .galeria {
@@ -126,6 +136,12 @@ footer {
 
 <body>
 
+<button class="botao-musica" id="botaoMusica" onclick="alternarMusica()">
+    🔊 Música
+</button>
+
+<div id="player-musica"></div>
+
 <header>
     <p>UM PRESENTINHO PARA VOCÊ</p>
     <h1>para o meu cassoinho ♡</h1>
@@ -135,31 +151,6 @@ footer {
         um pouquinho do que sinto por você.
     </p>
 </header>
-
-<section>
-    <div class="musica">
-        <h2>uma música para você ♡</h2>
-        <div class="linha"></div>
-
-        <p>
-            The Reason<br>
-            Hoobastank
-        </p>
-
-        <iframe
-            class="player"
-            src="https://www.youtube-nocookie.com/embed/fV4DiAyExN0"
-            title="The Reason - Hoobastank"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen>
-        </iframe>
-
-        <p>
-            para ouvir enquanto passeia<br>
-            por esse pedacinho da nossa história.
-        </p>
-    </div>
-</section>
 
 <section>
     <h2>um pedacinho de nós</h2>
@@ -229,6 +220,50 @@ footer {
     feito com carinho, especialmente para você ♡
     <p>Natal de 2026</p>
 </footer>
+
+<script>
+let player;
+let musicaTocando = false;
+
+function onYouTubeIframeAPIReady() {
+    player = new YT.Player('player-musica', {
+        width: '200',
+        height: '113',
+        videoId: 'fV4DiAyExN0',
+        playerVars: {
+            playsinline: 1
+        },
+        events: {
+            onStateChange: function(event) {
+                if (event.data === YT.PlayerState.PLAYING) {
+                    musicaTocando = true;
+                    document.getElementById('botaoMusica').innerText = '🔇 Música';
+                }
+
+                if (event.data === YT.PlayerState.PAUSED ||
+                    event.data === YT.PlayerState.ENDED) {
+                    musicaTocando = false;
+                    document.getElementById('botaoMusica').innerText = '🔊 Música';
+                }
+            }
+        }
+    });
+}
+
+function alternarMusica() {
+    if (!player || !player.playVideo) return;
+
+    if (musicaTocando) {
+        player.pauseVideo();
+    } else {
+        player.playVideo();
+    }
+}
+
+let script = document.createElement('script');
+script.src = 'https://www.youtube.com/iframe_api';
+document.head.appendChild(script);
+</script>
 
 </body>
 </html>
