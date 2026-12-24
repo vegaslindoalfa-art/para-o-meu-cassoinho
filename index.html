@@ -7,9 +7,7 @@
 <title>para o meu cassoinho ♡</title>
 
 <style>
-* {
-    box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
     margin: 0;
@@ -49,9 +47,7 @@ main {
     padding: 0 24px 70px;
 }
 
-.secao {
-    margin: 35px 0 65px;
-}
+.secao { margin: 35px 0 65px; }
 
 .moldura {
     background: #faf6ef;
@@ -115,22 +111,7 @@ main {
     box-shadow: 0 5px 15px #59443b20;
 }
 
-.foto-placeholder {
-    min-height: 230px;
-    background: #eee4d8;
-    border: 1px dashed #bba28e;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-    color: #967d6b;
-    font-size: 13px;
-    font-style: italic;
-}
-
-.presente {
-    margin: 30px 0 45px;
-}
+.presente { margin: 30px 0 45px; }
 
 .presente p {
     text-align: center;
@@ -191,9 +172,7 @@ main {
     box-shadow: 0 2px 8px #59443b22;
 }
 
-.botao-musica:active {
-    transform: scale(0.96);
-}
+.botao-musica:active { transform: scale(0.96); }
 
 #player-musica {
     position: fixed;
@@ -233,10 +212,7 @@ main {
     animation: asas 1.2s ease-in-out infinite alternate-reverse;
 }
 
-.mariposa.um {
-    left: 2%;
-    top: 20%;
-}
+.mariposa.um { left: 2%; top: 20%; }
 
 .mariposa.dois {
     right: 3%;
@@ -260,42 +236,26 @@ main {
 }
 
 @keyframes voar {
-    0%, 100% {
-        transform: translate(0, 0) rotate(-8deg);
-    }
-    25% {
-        transform: translate(12px, -18px) rotate(8deg);
-    }
-    50% {
-        transform: translate(-5px, -32px) rotate(-5deg);
-    }
-    75% {
-        transform: translate(10px, -12px) rotate(10deg);
-    }
+    0%, 100% { transform: translate(0, 0) rotate(-8deg); }
+    25% { transform: translate(12px, -18px) rotate(8deg); }
+    50% { transform: translate(-5px, -32px) rotate(-5deg); }
+    75% { transform: translate(10px, -12px) rotate(10deg); }
 }
 
 @keyframes asas {
-    from {
-        transform: rotateY(0deg) rotate(-12deg);
-    }
-    to {
-        transform: rotateY(55deg) rotate(12deg);
-    }
+    from { transform: rotateY(0deg) rotate(-12deg); }
+    to { transform: rotateY(55deg) rotate(12deg); }
 }
 
 @media (max-width: 480px) {
-    header h1 {
-        font-size: 28px;
-    }
+    header h1 { font-size: 28px; }
 
     main {
         padding-left: 28px;
         padding-right: 28px;
     }
 
-    .moldura {
-        padding: 25px 18px;
-    }
+    .moldura { padding: 25px 18px; }
 
     .mariposa {
         opacity: 0.6;
@@ -303,17 +263,13 @@ main {
     }
 
     .mariposa.dois,
-    .mariposa.quatro {
-        right: 1%;
-    }
+    .mariposa.quatro { right: 1%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
     .mariposa,
     .asa-esquerda,
-    .asa-direita {
-        animation: none;
-    }
+    .asa-direita { animation: none; }
 }
 </style>
 </head>
@@ -340,8 +296,7 @@ onclick="alternarMusica()">🔊 Música</button>
 </g>
 </g>
 <path d="M25 26 L25 40" stroke="#715344" stroke-width="2" stroke-linecap="round"/>
-<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17"
-stroke="#715344" fill="none" stroke-width="1"/>
+<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17" stroke="#715344" fill="none" stroke-width="1"/>
 </svg>
 </div>
 
@@ -358,8 +313,7 @@ stroke="#715344" fill="none" stroke-width="1"/>
 </g>
 </g>
 <path d="M25 26 L25 40" stroke="#715344" stroke-width="2" stroke-linecap="round"/>
-<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17"
-stroke="#715344" fill="none" stroke-width="1"/>
+<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17" stroke="#715344" fill="none" stroke-width="1"/>
 </svg>
 </div>
 
@@ -376,8 +330,7 @@ stroke="#715344" fill="none" stroke-width="1"/>
 </g>
 </g>
 <path d="M25 26 L25 40" stroke="#715344" stroke-width="2" stroke-linecap="round"/>
-<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17"
-stroke="#715344" fill="none" stroke-width="1"/>
+<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17" stroke="#715344" fill="none" stroke-width="1"/>
 </svg>
 </div>
 
@@ -394,8 +347,7 @@ stroke="#715344" fill="none" stroke-width="1"/>
 </g>
 </g>
 <path d="M25 26 L25 40" stroke="#715344" stroke-width="2" stroke-linecap="round"/>
-<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17"
-stroke="#715344" fill="none" stroke-width="1"/>
+<path d="M25 27 Q18 14 16 17 M25 27 Q32 14 34 17" stroke="#715344" fill="none" stroke-width="1"/>
 </svg>
 </div>
 
@@ -454,23 +406,23 @@ stroke="#715344" fill="none" stroke-width="1"/>
     </div>
 
     <div class="foto">
-        <img src="1b985a86cabd6dac3f7de13f8ce9ba50.jpg">
+        <img src="Foto%201%20com%20filtro%20fade.jpg" alt="Nós, foto 1">
     </div>
 
     <div class="foto">
-        <img src="24e3051c94acf40782ceab5f641e8568%20(1).jpg">
+        <img src="Foto%202%20com%20filtro%20fade.jpg" alt="Nós, foto 2">
     </div>
 
     <div class="foto">
-        <img src="31f5b99bd154872cf346e43ac1705394%20(1).jpg">
+        <img src="Foto%203%20com%20filtro%20fade.jpg" alt="Nós, foto 3">
     </div>
 
     <div class="foto">
-        <img src="71a7d70e031e3343e2096d2b69d2ccd8.jpg">
+        <img src="Foto%204%20com%20filtro%20fade.jpg" alt="Nós, foto 4">
     </div>
 
     <div class="foto">
-        <img src="d4f6460e2944d22074315752e0a1bb55.jpg">
+        <img src="Foto%205%20com%20filtro%20fade.jpg" alt="Nós, foto 5">
     </div>
 </section>
 
@@ -507,9 +459,7 @@ stroke="#715344" fill="none" stroke-width="1"/>
     </div>
 
     <div class="foto">
-        <div class="foto-placeholder">
-            Sua foto de Natal ficará aqui ♡
-        </div>
+        <img src="Foto%20com%20filtro%20fade%20(5).jpg" alt="Nosso primeiro Natal">
     </div>
 </section>
 
@@ -529,9 +479,7 @@ stroke="#715344" fill="none" stroke-width="1"/>
 
     <div class="presente">
         <div class="foto">
-            <div class="foto-placeholder">
-                Foto da camisa de mariposa ♡
-            </div>
+            <img src="Foto%20com%20filtro%20fade%20(3).jpg" alt="Camisa de mariposa">
         </div>
         <div class="presente-nome">para o meu insetolover favorito</div>
         <p>
@@ -542,9 +490,7 @@ stroke="#715344" fill="none" stroke-width="1"/>
 
     <div class="presente">
         <div class="foto">
-            <div class="foto-placeholder">
-                Foto do brinquedo da Masha ♡
-            </div>
+            <img src="Foto%20com%20filtro%20fade%20(2).jpg" alt="Brinquedo da Masha">
         </div>
         <div class="presente-nome">um carinho para o meu nenê</div>
         <p>
@@ -556,9 +502,7 @@ stroke="#715344" fill="none" stroke-width="1"/>
 
     <div class="presente">
         <div class="foto">
-            <div class="foto-placeholder">
-                Foto das mariposas de crochê ♡
-            </div>
+            <img src="Foto%20com%20filtro%20fade.jpg" alt="Mariposas de crochê">
         </div>
         <div class="presente-nome">feito à mão, com carinho</div>
         <p>
@@ -596,9 +540,7 @@ stroke="#715344" fill="none" stroke-width="1"/>
         </p>
 
         <div class="foto">
-            <div class="foto-placeholder">
-                Foto do pingente de não me esqueça ♡
-            </div>
+            <img src="Foto%20com%20filtro%20fade%20(1).jpg" alt="Pingente não me esqueça">
         </div>
 
         <div class="cartao-citacao">
